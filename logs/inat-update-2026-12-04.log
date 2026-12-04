@@ -14,7 +14,7 @@ Bounding box:  xmin: 153.0322 ymin: -27.55984 xmax: 153.0815 ymax: -27.53135
 z_range:       zmin: 0 zmax: 0
 Geodetic CRS:  WGS 84
 Adding cladistics ...
-[working] (30 + 0) -> 10 -> 16 | ■■■■■■■■■■                        29%
+[working] (19 + 0) -> 10 -> 27 | ■■■■■■■■■■■■■■■                   48%
 [working] (0 + 0) -> 0 -> 56 | ■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■  100%
 Running test suite ...
 
