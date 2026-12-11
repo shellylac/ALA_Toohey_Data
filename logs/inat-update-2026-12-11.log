@@ -14,13 +14,6 @@ Bounding box:  xmin: 153.0322 ymin: -27.55984 xmax: 153.0815 ymax: -27.53135
 z_range:       zmin: 0 zmax: 0
 Geodetic CRS:  WGS 84
 Adding cladistics ...
-[working] (95 + 0) -> 10 -> 27 | ■■■■■■■                           20%
-[working] (19 + 0) -> 10 -> 103 | ■■■■■■■■■■■■■■■■■■■■■■■■          78%
-[working] (0 + 0) -> 0 -> 132 | ■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■  100%
-Matched 131 of 132 taxonomic search terms in selected atlas (Australia).
-1 unmatched search term:
-• "Tachyspiza novaehollandiae"
-
 Running test suite ...
 
 ══ Testing update_occs_testQA.R ════════════════════════════════════════════════
@@ -49,10 +42,10 @@ Running test suite ...
 All tests passed. Proceeding with further analysis.
 
 
-Number of new occurrences added: 91
+Number of new occurrences added: 3
 
 
-Total number of occurrences in data: 61668
+Total number of occurrences in data: 61671
 
 
 These species are missing wiki URLs - created default URLs: 
